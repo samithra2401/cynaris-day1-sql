@@ -57,3 +57,4 @@ high_sales AS (
 )
 SELECT *
 FROM high_sales;
+-- Cynaris Week 4 Day SQL Practice
