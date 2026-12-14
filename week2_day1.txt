@@ -1,0 +1,9 @@
+Week 2 Day 1 - Data Visualisation
+Deliverable: visualisations.ipynb
+Charts completed:
+1. Line Chart
+2. Bar Chart
+3. Scatter Plot
+4. Histogram
+5. Box Plot
+Tools: Python, Matplotlib, Seaborn
