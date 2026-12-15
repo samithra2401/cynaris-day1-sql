@@ -1,0 +1,9 @@
+Week 2 Day 2 - Pandas Advanced
+
+Completed:
+- Pandas Merge
+- Pivot Table
+- Pandas Melt
+- Method Chaining
+
+Deliverable: advanced_pandas.ipynb
